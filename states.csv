@@ -1,0 +1,31 @@
+state_id,state_name,region_id,population
+1,Uttar Pradesh,5,200000000
+2,Maharashtra,4,120000000
+3,Bihar,3,120000000
+4,West Bengal,3,100000000
+5,Madhya Pradesh,5,80000000
+6,Tamil Nadu,2,75000000
+7,Rajasthan,4,75000000
+8,Karnataka,2,65000000
+9,Gujarat,4,65000000
+10,Andhra Pradesh,2,55000000
+11,Odisha,3,45000000
+12,Telangana,2,40000000
+13,Kerala,2,35000000
+14,Jharkhand,3,35000000
+15,Assam,6,35000000
+16,Punjab,1,30000000
+17,Haryana,1,30000000
+18,Chhattisgarh,5,30000000
+19,Delhi,1,20000000
+20,Jammu & Kashmir,1,15000000
+21,Uttarakhand,1,12000000
+22,Himachal Pradesh,1,7000000
+23,Tripura,6,4000000
+24,Meghalaya,6,3500000
+25,Manipur,6,3000000
+26,Nagaland,6,2500000
+27,Goa,2,1500000
+28,Arunachal Pradesh,6,1500000
+29,Mizoram,6,1200000
+30,Sikkim,6,700000
